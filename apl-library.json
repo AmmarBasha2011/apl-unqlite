@@ -1,0 +1,20 @@
+{
+  "name": "unqlite",
+  "package": "medspacy-unqlite",
+  "version": "1.0.0",
+  "title": "مكتبة unqlite للغة APL",
+  "description": "مكتبة unqlite للغة APL. كلمات عربية للغة APL تلف حزمة unqlite.",
+  "entry": "unqlite_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "medspacy-unqlite"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "unqlite"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-unqlite"
+}
