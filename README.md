@@ -1,3 +1,5 @@
+Last updated: 2026-12-15
+
 # مكتبة unqlite للغة APL
 
 مكتبة unqlite للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `unqlite`.
